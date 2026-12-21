@@ -9,8 +9,6 @@
 
 - 📫 How to reach me **jainnidhish31@gmail.com**
 
-- ⚡ Fun fact **I believe throwing a neural network at every problem is just an overkill**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/nidhish-jain-43ab52280/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nidhish-jain-43ab52280/" height="30" width="40" /></a>
